@@ -11,6 +11,9 @@ Internship Details:
  3. Role: Frontend Development Intern
  4. Technologies Used: HTML, CSS, JavaScript
 
+Live demo:
+  https://ayeshamasood783-droid.github.io/codealpha_tasks-ImageGallery/
+
 Features:
 
 1. Dark mode aesthetic UI
